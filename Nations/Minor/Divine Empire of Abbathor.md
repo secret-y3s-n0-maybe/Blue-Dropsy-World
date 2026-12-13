@@ -1,0 +1,1 @@
+A cult masquerading as a nation, it is ruled directly by [[Abbathor]], dwarven god of greed & conquest. Initially founded in 636, the cult gradually rose in power until seizing power in 1545. In 1636, during the millennia celebration of the cult, the province of [[Kingdom Of Oriath|Oriath]] broke off and declared independence, beginning a war it is still fighting. 

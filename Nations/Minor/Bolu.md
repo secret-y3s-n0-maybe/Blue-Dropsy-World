@@ -1,0 +1,2 @@
+A nation of Giants, closed off from the outside world from time immemorial. This extreme isolation has caused them to lag behind the rest of the world in terms of technology and culture. There is little knowledge of the internal happenings of the Khanate, and great pains are gone to ensure this doesn't change. 
+They have erected nigh impenetrable fortifications across the length of their border.

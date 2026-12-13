@@ -1,0 +1,1 @@
+Association of merchants, town halls, all those that might need the services of adventurer's. A much looser association that exists as a powerful middleman to counteract the power of the [[Adventurer's Guild]] & to connect those that might need the Guilds services with the Guild.

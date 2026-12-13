@@ -1,0 +1,1 @@
+A council of the three southern dwarven kingdoms, [[Kingdom of Mond|Mond]], [[Kingdom of Sakavar|Sakavar]], & [[Kingdom Of Oriath |Oriath]]. Oriath's seat was once taken by the Kingdom of Kima. The seat was left empty in the period from the Abbathor Coup to Oriath's Declaration of Independence

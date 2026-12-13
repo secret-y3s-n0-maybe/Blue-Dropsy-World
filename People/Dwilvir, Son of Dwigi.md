@@ -1,0 +1,1 @@
+Last Heir to Kima's Throne, & current king of the [[Kingdom Of Oriath]]. 

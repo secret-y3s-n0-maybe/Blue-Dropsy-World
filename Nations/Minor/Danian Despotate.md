@@ -1,0 +1,3 @@
+The Danian Despotate is a High Elf nation, founded in 1106. It has had the same Despot since it's founding. It is a very prosperous nation for its high elf population, however it deals heavily in slaves & the slave trade, frequently launching slave raids on its neighbours to kidnap and enslave their population. The only reason it still exists is because it also houses some of the most powerful high elf mages alive. 
+
+	update with jardea information

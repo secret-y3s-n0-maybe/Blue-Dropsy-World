@@ -1,0 +1,1 @@
+Named so because its victims turn blue and their skin slowly droops and sags until it gradually sloughs off their body, caused by the spores of a fungus that grows around demonic interference
