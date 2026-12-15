@@ -1,1 +1,1 @@
-A small tribe of Rohand Humans, sought protection from the [[United Provinces of Aberia |UPA]] during the Mad King's Conquest, but couldn't bargain for voting power, and so is simply a protectorate. It mantains strong ties with [[Uld]].
+A small tribe of Rohand Humans, sought protection from the [[Daloran Union|UPD]] during the Mad King's Conquest, but couldn't bargain for voting power, and so is simply a protectorate. It mantains strong ties with [[Uld]].

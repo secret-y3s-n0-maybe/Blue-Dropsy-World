@@ -13,6 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
+                "file": "Nations/Major/Daloran Union.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Daloran Union"
+            }
+          },
+          {
+            "id": "deeaf89022632b1a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "Miscellaneous/Blue Dropsy.md",
                 "mode": "source",
                 "source": false,
@@ -31,7 +55,8 @@
               "title": "Blue Dropsy"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -195,47 +220,46 @@
       "bases:Create new base": false
     }
   },
-  "active": "88f0650451c1b996",
+  "active": "deeaf89022632b1a",
   "lastOpenFiles": [
-    "Nations/Major/United Provinces of Aberia.md",
-    "Cities/Harden.md",
-    "Miscellaneous/Geography.md",
-    "Miscellaneous/Southern Dwarven Council.md",
-    "Miscellaneous/Morb Island.md",
+    "Cities/Dúnflugh.md",
+    "Map/Inseterra 2026-12-15.map.crswap",
+    "Map/Inseterra 2026-12-15.map",
+    "Map/Past versions/Inseterra 2026-12-15-23-13.map",
     "Miscellaneous/Blue Dropsy.md",
-    "Miscellaneous/Calendar system.md",
-    "Nations/Major/Marches of Sylval.md",
-    "Nations/Major/Kingdom of Lania.md",
-    "Nations/Major/Jardean Heptarchy.md",
-    "Nations/Minor/Viceroyalty of Heartia.md",
-    "Nations/Minor/Bolu.md",
-    "Nations/Minor/Danian Despotate.md",
-    "Races & Cultures/Dwarven Cultures.md",
-    "Nations/Minor/Uld.md",
+    "Cities/Tubberlachlan.md",
+    "Cities/The Mad King.md",
     "Cities/Qat'su.md",
     "Cities/Kuld.md",
     "Cities/Dustcross.md",
+    "Geography/Inseterra.md",
+    "Geography/Dalgorm.md",
+    "Geography/Bontes Acuta.md",
+    "Geography/Cuigphoirt Sea.md",
+    "Geography/Baleacht Island.md",
+    "Map/Inseterra 2026-12-15-23-13.map.crswap",
+    "Map/Inseterra 2026-12-15-23-13.map",
+    "History/Mad King's War.md",
+    "Mythology/Connel.md",
+    "Nations/Minor/Bolu.md",
+    "Cities/Harden.md",
     "People/Sultan Selim Kusur.md",
-    "People/Sultan Iskandar Kusur.md",
-    "People/General Blacktalon.md",
-    "People/Dwilvir, Son of Dwigi.md",
+    "Nations/Minor/Kusurriyya Sultanate.md",
+    "Nations/Major/Daloran Union.md",
+    "Nations/Major/Jardean Heptarchy.md",
+    "Nations/Major/Kingdom of Achtgalan.md",
+    "Map/Loklein.map.crswap",
+    "Nations/Minor/Kingdom of Sakavar.md",
+    "Nations/Minor/Divine Empire of Abbathor.md",
+    "Nations/Minor/Kingdom of Mond.md",
+    "Nations/Minor/Principality of Audrockia.md",
+    "Nations/East Coast of West Continent",
+    "Geography",
+    "Politics",
+    "History",
     "Untitled.canvas",
     "Untitled 1.canvas",
-    "Map/Cordonland 2026-06-19-16-43.map",
     "Map/Past versions/Cordonland 2026-06-19-16-30.svg",
-    "Map/Cordonland 2026-06-16-13-38.svg",
-    "Map/Past versions",
-    "Map/Cordonland 2026-06-19-16-29.map",
-    "Nations/Minor/Principality of Audrockia.md",
-    "Nations/Minor/Protectorate of Z’pre.md",
-    "Miscellaneous/Adventuring/Adventurer's Guild.md",
-    "Miscellaneous/Adventuring/Guilds & Towns Organisation for Cooperation.md",
-    "Map/Past versions/Cordonland 2026-06-16-21-25.map",
-    "Cities/City States",
-    "People",
-    "Cities",
-    "Races & Cultures/Untitled",
-    "Races & Cultures/Human",
-    "Races & Cultures"
+    "Map/Cordonland 2026-06-16-13-38.svg"
   ]
 }

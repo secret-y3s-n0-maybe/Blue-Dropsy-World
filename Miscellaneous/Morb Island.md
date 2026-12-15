@@ -1,1 +1,0 @@
-Morb Island is an uninhabited island, currently housing an invasion from the abyss

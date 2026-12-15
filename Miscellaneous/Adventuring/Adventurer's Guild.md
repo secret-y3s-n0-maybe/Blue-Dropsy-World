@@ -1,1 +1,1 @@
-Union of adventurers, deals with the [[Guilds & Towns Organisation for Cooperation]] to contract adventurers for quests, protection, etc. Negotiates prices, deals, & contracts. 
+Union of adventurers, deals with the [[Association of Guilds & Towns]] to contract adventurers for quests, protection, etc. Negotiates prices, deals, & contracts. 

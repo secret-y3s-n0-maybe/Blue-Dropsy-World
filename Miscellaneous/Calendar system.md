@@ -1,1 +1,0 @@
-Cal Endar chose the year 0 to be the year 0 when deciding to start keeping track of years. The years are separated into Before Cal Endar and Cal Endar or BCE and CE.
